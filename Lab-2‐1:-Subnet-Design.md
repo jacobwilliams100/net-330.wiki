@@ -4,7 +4,7 @@
 
 ### Commands to navigate different modes on a Cisco Switch/Router
 
-'''enable''' turns the device on
+```enable``` turns the device on
 
 '''config''' gets you to config mode where you configure settings that have to do with all interfaces. Your command line will start with (config) in this mode.
 
