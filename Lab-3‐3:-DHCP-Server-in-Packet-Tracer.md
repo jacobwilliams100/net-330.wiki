@@ -9,3 +9,7 @@ Testing DHCP Server
 Configuring router forwarding for DHCP
 
 ![image](https://github.com/user-attachments/assets/2f85c550-cef0-42f8-92d6-da5887e31224)
+
+Now all clients should be able to receive IPV4 address assignments.
+
+![image](https://github.com/user-attachments/assets/d3ff7011-9baa-440d-ad90-63f7b1723166)
