@@ -13,3 +13,7 @@ Configuring router forwarding for DHCP
 Now all clients should be able to receive IPV4 address assignments.
 
 ![image](https://github.com/user-attachments/assets/d3ff7011-9baa-440d-ad90-63f7b1723166)
+
+## Quick Reference: DHCP in Packet Tracer
+
+Creating Pools:
