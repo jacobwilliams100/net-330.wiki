@@ -4,9 +4,9 @@
 
 # Hospital Router
 
-enable routing with ```ip routing```
+### enable routing with ```ip routing```
 
-Add vlans with GUI or the commands
+### Add vlans with GUI or the commands
 
 ```vlan ##```
 
@@ -18,10 +18,10 @@ Or remove vlans with
 
 ```no vlan ##```
 
-Assigning IP Addresses to VLANS:
+### Assigning IP Addresses to VLANS:
 
 ```interface vlan #```
 
 ```ip address  (a.b.c.d) (w.x.y.z)```
 
-
+### Trunking to core switches:
