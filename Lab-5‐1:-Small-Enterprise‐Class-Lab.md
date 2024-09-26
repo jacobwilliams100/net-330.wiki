@@ -14,3 +14,14 @@ Add vlans with GUI or the commands
 
 ```exit```
 
+Or remove vlans with
+
+```no vlan ##```
+
+Assigning IP Addresses to VLANS:
+
+```interface vlan #```
+
+```ip address  (a.b.c.d) (w.x.y.z)```
+
+
