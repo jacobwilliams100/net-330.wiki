@@ -5,3 +5,12 @@
 # Hospital Router
 
 enable routing with ```ip routing```
+
+Add vlans with GUI or the commands
+
+```vlan ##```
+
+```name vlanName```
+
+```exit```
+
