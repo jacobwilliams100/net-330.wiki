@@ -4,9 +4,11 @@
 
 # Hospital Router
 
-### enable routing with ```ip routing```
+### enable routing 
 
-### Add vlans with GUI or the commands
+with ```ip routing```
+
+### Add vlans
 
 ```vlan ##```
 
@@ -25,3 +27,15 @@ Or remove vlans with
 ```ip address  (a.b.c.d) (w.x.y.z)```
 
 ### Trunking to core switches:
+
+```interface Fastethernet #/#```
+
+```switchport trunk encapsulation dot1q```
+
+```switchport mode trunk```
+
+```switchport trunk allowed vlan add ##``` to add vlan to trunk
+
+```switchport trunk allowed vlan remove ##``` to remove vlan from trunk
+
+
