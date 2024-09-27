@@ -36,4 +36,4 @@ The one problem I encountered was that for some reason, vlan 1 was never turned 
 
 ```(config)#interface vlan 1```
 
-```(config-if)# no shutdown````
+```(config-if)# no shutdown```
