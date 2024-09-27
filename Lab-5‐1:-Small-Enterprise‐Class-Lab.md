@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/7e174136-cbaa-484b-b691-ebe732528996)
+
 # Initial Network Setup
 
 ![image](https://github.com/user-attachments/assets/98bbdd9d-165f-4b14-abdc-4e150d31b010)
