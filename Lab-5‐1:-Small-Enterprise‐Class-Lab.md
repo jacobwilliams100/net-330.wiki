@@ -189,3 +189,7 @@ Back on WEB, we will go to HTTP-> edit index.html to add some of our own content
 Now using desktop->web browser, we type in the URL we assigned a DNS record, and we should be able to see the new content.
 
 ![image](https://github.com/user-attachments/assets/c2b8f27d-b8d7-45f4-8bb8-4ce076846138)
+
+# Reflection
+
+This lab went very smoothly. The only issue I encountered was client being unable to use the DNS records after creation because their DHCP lease was from before the DNS server was set up. All I had to do was edit the DHCP zones to include the DNS server, and manually get a new DHCP lease with ipconfig /release and ipconfig /renew.
