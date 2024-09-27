@@ -44,4 +44,4 @@ For trunking...
 
 # Issues
 
-Everything worked on the first try, but this was my first time using packet tracer so I had to learn everything from web resources.
+Everything worked on the first try, but this was my first time using packet tracer so I had to learn how to set everything up from web resources.
