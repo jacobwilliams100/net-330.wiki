@@ -41,3 +41,7 @@ For trunking...
 ```(config)interface range FastEthernet 0/x-y``` (let's you configure multiple ports at one time)
 
 ```(config-if-range)switchport access vlan x``` (defines the vlan for all ports in the range)
+
+# Issues
+
+Everything worked on the first try, but this was my first time using packet tracer so I had to learn everything from web resources.
