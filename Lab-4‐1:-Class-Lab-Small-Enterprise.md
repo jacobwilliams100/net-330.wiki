@@ -8,3 +8,7 @@
 * 1 stop bit
 * connection type Serial
 * and Open the connection
+
+# Resetting router settings
+* ```write erase```
+![image](https://github.com/user-attachments/assets/b671e6f0-0dbd-4853-8463-35cf1504b941)
