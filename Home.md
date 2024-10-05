@@ -9,3 +9,5 @@ Welcome to the net-330 wiki!
 [Lab 4‐1: Class Lab Small Enterprise](https://github.com/jacobwilliams100/net-330/wiki/Lab-4%E2%80%901:-Class-Lab-Small-Enterprise)
 
 [Lab 5‐1: Small Enterprise‐Class Lab](https://github.com/jacobwilliams100/net-330/wiki/Lab-5%E2%80%901:-Small-Enterprise%E2%80%90Class-Lab)
+
+[Lab 6‐1: NAT Configuration - Static NAT](Lab 6‐1: NAT Configuration - Static NAT)
