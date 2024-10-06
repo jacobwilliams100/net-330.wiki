@@ -16,6 +16,14 @@ as expected, it fails because we have not set up PAT yet.
 
 # Configuring PAT on Router 1
 
+First, we create a pool with ```ip nat pool (poolname) permit a.b.c.d w.x.y.z``` where a.b.c.d is the network address and w.x.y.z is the netmask.
+
+Then we create an access-list to define which internal IPs can use the pool with ```access-list (#) permit a.b.c.d z.y.x.w``` where # is the number you want to assign. Also, notice you must invert your netmask.
+
+Then, we assign the pool and access role to the inside interface with ```ip nat inside source list (#) pool (poolname) overload```
+
+Overload states that the IP can be used by multiple clients (essentially infinite)
+
 ![image](https://github.com/user-attachments/assets/526c4798-e206-4296-8ded-347b43bfff74)
 
 ## Testing
