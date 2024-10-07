@@ -20,7 +20,8 @@ working as expected.
 
 # Static NAT on Border Router
 
-![image](https://github.com/user-attachments/assets/836b4fce-d59a-493b-a596-7be0c5b0e84e)
+![image](https://github.com/user-attachments/assets/5eaec2e9-b7d4-4fbe-856d-4586ff77632f)
 
-## Testing ping from BT Server to Ireland Pub Web Server
+## Testing ping and HTTP from BT Server to Ireland Pub Web Server
 
+![image](https://github.com/user-attachments/assets/d2bd2a65-252a-4d3b-8ec2-2605383b33ad)
