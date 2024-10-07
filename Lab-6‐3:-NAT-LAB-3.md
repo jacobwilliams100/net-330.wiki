@@ -14,7 +14,13 @@ Setting IPs & GWs for hosts
 
 ## Viewing NAT table on CC Border Router
 
+![image](https://github.com/user-attachments/assets/698fe7fb-629c-44e5-9d03-8af9cef974dd)
 
+working as expected.
 
 # Static NAT on Border Router
+
+![image](https://github.com/user-attachments/assets/836b4fce-d59a-493b-a596-7be0c5b0e84e)
+
+## Testing ping from BT Server to Ireland Pub Web Server
 
