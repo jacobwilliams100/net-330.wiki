@@ -12,10 +12,78 @@
 
 ![image](https://github.com/user-attachments/assets/96335690-b0cb-403c-8577-b758529183d0)
 
-### Data-CenterRouter3
+### DataCenter-Router3
 
 ![image](https://github.com/user-attachments/assets/c3baded9-66bb-49c5-8ee5-27296504915f)
 
 ### West-Router4
 
 ![image](https://github.com/user-attachments/assets/595663b5-b031-452c-9a34-581c54b44262)
+
+# 2. Add your name as part of the hostname on each router
+
+### Border-Router1
+
+![image](https://github.com/user-attachments/assets/a4ea46c0-662d-46a0-b90b-0a1872dab436)
+
+### East-Router2
+
+![image](https://github.com/user-attachments/assets/899f04eb-22bc-4cc0-b337-db0d5d434b3b)
+
+### DataCenter-Router3
+
+![image](https://github.com/user-attachments/assets/ee1be453-5fac-46df-87ae-a2f0171f7628)
+
+### West-Router4
+
+![image](https://github.com/user-attachments/assets/0b2647b7-3370-4090-9955-b5e71e4feba1)
+
+# 3. Assign IP to the East and West PC's from the appropriate network
+
+### East-PC
+
+![image](https://github.com/user-attachments/assets/57a8a4fe-bcdd-4900-8af5-331438524890)
+
+### West-PC
+
+![image](https://github.com/user-attachments/assets/12b7c567-a904-4789-b491-fe4099d6a7a2)
+
+# 4. Configure OSPF on all the routers
+
+### Border-Router1
+
+![image](https://github.com/user-attachments/assets/d46f8975-6203-4f7b-bf44-6e468d64d5f8)
+
+### East-Router2
+
+![image](https://github.com/user-attachments/assets/952d807e-e93e-4234-8e4c-dcea8963fb74)
+
+### DataCenter-Router3
+
+![image](https://github.com/user-attachments/assets/ab8e1093-10e6-46d1-a042-e18085daade8)
+
+### West-Router4
+
+![image](https://github.com/user-attachments/assets/cba4af55-4d14-441c-92dc-92e5ee9b87e7)
+
+# 5. Goal is to have East PC Ping West PC
+
+![image](https://github.com/user-attachments/assets/c6f1abba-4731-4095-a8f6-a0dbccde0262)
+
+# 6. Submit Screenshots:
+
+Successful ping of East and West PC:
+
+![image](https://github.com/user-attachments/assets/268be9aa-b57e-4848-b5ed-e322b646fdb1)
+
+Output of "sh ip route" on Data Center Router
+
+![image](https://github.com/user-attachments/assets/70c277f5-caaa-4a70-8748-c0a2c9dc5b19)
+
+Output of "sh ip route" on East Router 
+
+![image](https://github.com/user-attachments/assets/f5c3dc06-a668-4a9d-a644-02adfdbc3a94)
+
+Output of "sh ip route" on West Router
+
+![image](https://github.com/user-attachments/assets/ed918b0a-d344-4cb0-947a-4c666bb2d6f6)
