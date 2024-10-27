@@ -76,6 +76,8 @@ Successful ping of East and West PC:
 
 ![image](https://github.com/user-attachments/assets/268be9aa-b57e-4848-b5ed-e322b646fdb1)
 
+![image](https://github.com/user-attachments/assets/ff977cea-e712-4055-9b7a-790b4781d7f8)
+
 Output of "sh ip route" on Data Center Router
 
 ![image](https://github.com/user-attachments/assets/70c277f5-caaa-4a70-8748-c0a2c9dc5b19)
