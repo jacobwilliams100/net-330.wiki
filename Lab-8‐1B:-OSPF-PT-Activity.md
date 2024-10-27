@@ -2,6 +2,12 @@
 
 ![image](https://github.com/user-attachments/assets/1ef66ebf-2342-4742-a1dc-8d85c9c0c179)
 
+Key commands:
+
+```router ospf #``` to create OSPF instance where # is the instance number
+
+```network a.b.c.d w.x.y.z area #``` where a.b.c.d is the network address, w.x.y.z is the wildcard subnet mask (switch all 1s and 0s) and # is the area number
+
 # 1. Use IP info above to configure the network (this means assigning IP addresses to the appropriate router interfaces)
 
 ### Border-Router1
