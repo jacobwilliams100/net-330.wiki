@@ -20,7 +20,8 @@ Continued from (Lab 9‐1: Build‐a‐Network Challenge 1([https://github.com/j
 
 # OSPF routing within Foster 202 co
 
-Completed in last lab: (Lab 9‐1: Build‐a‐Network Challenge 1)[https://github.com/jacobwilliams100/net-330/wiki/Lab-9%E2%80%901:-Build%E2%80%90a%E2%80%90Network-Challenge-1]
+Completed in last lab: 
+Continued from (Lab 9‐1: Build‐a‐Network Challenge 1([https://github.com/jacobwilliams100/net-330/wiki/Lab-9%E2%80%901:-Build%E2%80%90a%E2%80%90Network-Challenge-1]
 
 # BGP Routing for ISPs, Partner, Customer, and External Foster 202
 
