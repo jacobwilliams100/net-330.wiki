@@ -1,5 +1,9 @@
 ![Build-a-Net-Challenge](https://github.com/user-attachments/assets/e57b2de5-73d9-4069-96f9-d29b19bec4da)
 
+# 1. Only configure Foster 202 Co. Network
+
+ISP's and Remote Sites are the next lab (Challenge 2)
+
 # 2. Configuring interfaces
 
 ## MTL-Router
@@ -38,3 +42,48 @@ Assigning vlan access to physical ports
 
 Pinging adjacent interfaces
 
+![image](https://github.com/user-attachments/assets/9a9aa796-dfaf-4fc2-8470-2e71ab3f0ccb)
+
+# 4. Set up OSPF Routing
+
+## MTL-Router
+
+![image](https://github.com/user-attachments/assets/c39df7e4-4be0-4d97-bf44-ab0e77890589)
+
+## BTV-Router
+
+![image](https://github.com/user-attachments/assets/14b11246-7e29-45c9-9fe8-1ddeded8ac8d)
+
+```default-information originate``` is used to advertise the default route to its neighboring routers
+
+## BTV-Multilayer-Switch
+
+![image](https://github.com/user-attachments/assets/e19c22d7-783a-4a94-92ec-df5ca273d110)
+
+# 5. Ping successfully among BTV-User, BTV-DC, and MTL networks
+
+Ping user to DC
+
+![image](https://github.com/user-attachments/assets/62b025f6-ef9f-4145-8a7c-8e200d863f3f)
+
+Ping user to MTL
+
+![image](https://github.com/user-attachments/assets/a5878b30-3406-4285-81b1-4aa2e2287354)
+
+Ping MTL to DC
+
+![image](https://github.com/user-attachments/assets/9d2b47b0-db59-428b-9f1c-6c8376d1de71)
+
+# Submit
+
+Screenshot of "sh ip route" on BTV-Router
+
+![image](https://github.com/user-attachments/assets/64b23a50-46e1-4cf5-8bcd-693063a9e265)
+
+Screenshot of "sh ip route" on MTL-Router
+
+![image](https://github.com/user-attachments/assets/b70a9b7f-e401-413c-abe4-e82ff05b80e6)
+
+Screenshot of User Laptop pinging Montreal Laptop
+
+![image](https://github.com/user-attachments/assets/a5878b30-3406-4285-81b1-4aa2e2287354)
