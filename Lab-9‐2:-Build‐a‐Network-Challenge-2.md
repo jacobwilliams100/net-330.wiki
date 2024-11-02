@@ -40,6 +40,8 @@ We will work left-to-right
 
 ## Pacific-ISP
 
+![image](https://github.com/user-attachments/assets/e41eaa65-98c8-4aa9-afaf-45ecacfcb75e)
+
 * Defining and enabling interfaces with ```ip address``` and ```no shutdown```
 
 * Enable BGP and assign AS with ```router bgp```
@@ -47,8 +49,6 @@ We will work left-to-right
 * Define neighbors and remote AS with ```neightbor``` and ```remote as```
 
 * Define networks for BGP
-
-![image](https://github.com/user-attachments/assets/e41eaa65-98c8-4aa9-afaf-45ecacfcb75e)
 
 ## Partner Co
 
