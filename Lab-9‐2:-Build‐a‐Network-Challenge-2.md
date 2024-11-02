@@ -1,6 +1,6 @@
 ![Build-a-Ne-Challenge2-BGP](https://github.com/user-attachments/assets/a5d632b9-c9b1-4656-9855-6a42eb10c02c)
 
-Continued from (Lab 9‐1: Build‐a‐Network Challenge 1([https://github.com/jacobwilliams100/net-330/wiki/Lab-9%E2%80%901:-Build%E2%80%90a%E2%80%90Network-Challenge-1]
+Continued from (Lab 9‐1: Build‐a‐Network Challenge 1)[https://github.com/jacobwilliams100/net-330/wiki/Lab-9%E2%80%901:-Build%E2%80%90a%E2%80%90Network-Challenge-1]
 
 # Additional work on BTV-Router
 
