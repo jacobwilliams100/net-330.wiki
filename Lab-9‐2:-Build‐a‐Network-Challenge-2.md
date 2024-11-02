@@ -30,3 +30,22 @@ We will work left-to-right
 
 ## Customer Co
 
+![image](https://github.com/user-attachments/assets/42ae1ec3-0130-4c80-aea3-865a7554aeba)
+
+# Submit
+
+Screenshot of "sh ip route" on Pacific ISP
+
+![image](https://github.com/user-attachments/assets/a18a1154-1ea7-4406-a701-033903892c20)
+
+Screenshot of "sh ip route" on Vermont ISP
+
+![image](https://github.com/user-attachments/assets/48789e62-e477-47d6-a60b-d276fc5eeb04)
+
+Screenshot of "sh ip route" on BTV-Router
+
+![image](https://github.com/user-attachments/assets/217bc065-b5d4-48ba-9a75-2d4d08baf228)
+
+Screenshot of Customer PC pinging Data-Center Station
+
+![image](https://github.com/user-attachments/assets/0e90cade-60f1-4427-b690-aea7aaecea34)
