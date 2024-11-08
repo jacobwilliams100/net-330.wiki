@@ -26,6 +26,8 @@ PC1 cannot ping 200.200.200.1
 
 But it can still ping everything else, as expected
 
+![image](https://github.com/user-attachments/assets/9eb52e79-1ca8-4c1a-aeb1-d4aeabbb8f82)
+
 ## VTY exercise
 
 (skip this one)
@@ -59,4 +61,14 @@ However, it can still access the server through the web browser because port 80 
 Similarly, the email server can be reached on port 25 because this is the standard SMTP port, but not via ping.
 
 ![image](https://github.com/user-attachments/assets/95f3a44f-adeb-48cc-832b-1daa745572dc)
+
+## Submission
+
+Screenshot showing "Check Results"
+
+![image](https://github.com/user-attachments/assets/82d6b2f7-60b1-4c71-a4ad-965a2d025426)
+
+Config of R1 showing the Bonus ACLs
+
+![image](https://github.com/user-attachments/assets/8e84ff4b-5547-4956-99e3-3031bc1027f5)
 
