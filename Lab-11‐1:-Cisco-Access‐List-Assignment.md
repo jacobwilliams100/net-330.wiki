@@ -32,3 +32,31 @@ But it can still ping everything else, as expected
 
 ## Configure the network to deny all access from the ISP to the File Server (192.168.20.210). Allow access from any other device.
 
+![image](https://github.com/user-attachments/assets/d277d0d4-a004-41c4-ab7a-9af1350fe0f0)
+
+As expected, ISP cannot ping the File Server, but it can ping other servers
+
+![image](https://github.com/user-attachments/assets/6067612c-691b-4099-8f22-779bed093f47)
+
+Other hosts such as PC5 can still ping the File Server.
+
+![image](https://github.com/user-attachments/assets/a778f630-94a7-4586-bda7-6c57741e28a3)
+
+## Configure only Mail access to the Mail Server (192.168.20.200), Configure only Web access to the Web Server (192.168.20.201)
+
+I got partway through the mail access component and realized it would be easy to combine them into one extended ACL
+
+![image](https://github.com/user-attachments/assets/0edfa9a8-9dd5-4d9c-9657-d3cf01481599)
+
+As expected, PC1 cannot ping the web server because ICMP traffic is blocked
+
+![image](https://github.com/user-attachments/assets/2f629aa8-dae9-44dd-864e-038d270624f3)
+
+However, it can still access the server through the web browser because port 80 (HTTP) is allowed through the MAIL rule
+
+![image](https://github.com/user-attachments/assets/1dd49dff-28ad-4a37-9bfd-b06ea88ecf51)
+
+Similarly, the email server can be reached on port 25 because this is the standard SMTP port, but not via ping.
+
+![image](https://github.com/user-attachments/assets/95f3a44f-adeb-48cc-832b-1daa745572dc)
+
