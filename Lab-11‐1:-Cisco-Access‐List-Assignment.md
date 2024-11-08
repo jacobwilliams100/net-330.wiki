@@ -72,3 +72,22 @@ Config of R1 showing the Bonus ACLs
 
 ![image](https://github.com/user-attachments/assets/8e84ff4b-5547-4956-99e3-3031bc1027f5)
 
+## Useful commands:
+
+Create a standard ACL with ```ip access-list standard [name]```
+
+Deny addresses and ranges for this ACL with ```deny a.b.c.d w.x.y.z``` where a.b.c.d is the IP address and w.x.y.z is the wildcard mask (which is 0 in the case of an individual address deny.
+
+```permit any``` to allow other traffic
+
+then switch to the desired interface, and do ```ip access-group [name] [in/out]```
+
+Create an extended ACL with ```ip access-list [name]```
+
+Allow/Deny addresses/ranges with ```[allow/deny] a.b.c.d e.f.g.h i.j.k.l m.n.o.z``` where a.b.c.d e.f.g.h is the source address/wildcard and i.j.k.l m.n.o.z is the destination address/wildcard.
+
+You can specify a port with ```eq [portno]```
+
+Don't forget ```permit ip any any```
+
+Assign to interface with ```ip access-group [name] [in/out]```
