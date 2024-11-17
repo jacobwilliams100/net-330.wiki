@@ -48,3 +48,69 @@ Successful!
 
 ## 1. Enable ipv6 unicast-routing as you did with Champlain and Middlebury
 
+![image](https://github.com/user-attachments/assets/79b79464-887f-47f4-9437-7c80abcbe9aa)
+
+## 2. Assign an IP to F0/0 using the "eui" shortcut. This essentially sets the prefix and then uses that MAC address for the host portion This is similar to auto-config but is used on the router itself.
+
+![image](https://github.com/user-attachments/assets/15d27e7b-8053-4474-8a91-07bd66376895)
+
+## 3. Make sure the interface is not shutdown
+
+![image](https://github.com/user-attachments/assets/69f98508-5d19-439a-91eb-2a5fae419daf)
+
+## 4. Exit config mode and run "show ip v6 interface brief" to see that an IPv6 address is assigned
+
+![image](https://github.com/user-attachments/assets/f97d4428-1d13-4ad2-9782-fa7f92a6b76f)
+
+# Step 5. Configure Middlebury and Champlain router ISP interfaces to get IPv6 addresses
+
+## 1. On both routers, for FastEthernet 0/0, set the ipv6 address to autoconfigure:
+
+![image](https://github.com/user-attachments/assets/3216d10f-de34-4bee-8cb0-73afb4ea7cf0)
+
+## 2. Make sure interfaces are not shutdown
+
+![image](https://github.com/user-attachments/assets/23c52522-60e3-469b-9a9c-dcd8f48c5cd5)
+
+## 3. Use ```show ipv6 interface brief``` to make sure they have addresses on the VTEL network
+
+![image](https://github.com/user-attachments/assets/c829f835-3833-41ff-89b6-6735d1bbf3e1)
+
+## 4. Ping among the router VTEL addresses to ensure connectivity
+
+![image](https://github.com/user-attachments/assets/b2f96d20-5f73-4408-91aa-6e6853c0448a)
+
+All devices on VTEL may ping each other.
+
+# Step VI: Configure IPv6 RIP so that the Routes are Broadcast
+
+## 1. On all 3 routers - and each interface using IPv6 - enable RIP with a process number.
+
+From interface config mode ```ipv6 rip process1 enable``` (can be any number, but 1 is common)
+
+![image](https://github.com/user-attachments/assets/13277610-fa0e-4c83-9599-eb9c0f46a80e)
+
+![image](https://github.com/user-attachments/assets/00088e32-520b-406f-a612-82ab95c9657d)
+
+![image](https://github.com/user-attachments/assets/d45274b2-f1d1-4c61-b389-eb1143665ad4)
+
+## 2. Exit config mode: run the show ipv6 route command and you should see all of the networks on each of the routers
+
+![image](https://github.com/user-attachments/assets/5e7871e0-6bf0-4b1c-b05c-24173d5410d9)
+
+![image](https://github.com/user-attachments/assets/0406bead-43f0-4231-8bc1-9acfdeb63373)
+
+![image](https://github.com/user-attachments/assets/058bf67c-6179-4859-9e97-26f07dcf5701)
+
+## 3. You should now be able to ping Champlain Host to Middlebury Host!
+
+![image](https://github.com/user-attachments/assets/588e1d3c-e9c9-4cee-bd65-1074223c3da2)
+
+
+# Submit:
+
+* Screenshots of output from "show ipv6 route" command on all **3 routers**
+
+* Screenshots of successful ping using ipv6 address between Champlain and Middlebury hosts
+
+View last 4 screenshots.
