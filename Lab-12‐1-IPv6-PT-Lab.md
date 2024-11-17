@@ -22,3 +22,17 @@
 
 # Step II: config Champlain Host using SLAAC
 
+## 1. SLAAC is a service that hosts can use to auto-assign IP addresses based on the local routers prefix and the hosts MAC address.
+
+## 2. On Champlain Host- Desktop-IP configuration: Click Auto-Config under IPv6 Configuration
+
+## 3. You should see IP address populate starting with 2620:e4:c000...
+
+![image](https://github.com/user-attachments/assets/b03ab6cd-018f-47d7-876d-6de43abb6ff1)
+
+## 4. From the Desktop Command Prompt: ping 2620:e4:c000::1 and it should succeed
+
+![image](https://github.com/user-attachments/assets/4067d3e7-e99a-47c2-9f62-c175d9a3cc05)
+
+# Step III: Repeat Steps I and II for Middlebury
+
