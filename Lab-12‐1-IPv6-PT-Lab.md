@@ -36,3 +36,15 @@
 
 # Step III: Repeat Steps I and II for Middlebury
 
+## 1. Perform the same steps for Middlebury but make sure to update the IPv6 networks/prefixes for Middlebury
+
+![image](https://github.com/user-attachments/assets/c3f3eddd-6757-491f-be0c-6dc3289e53bb)
+
+![image](https://github.com/user-attachments/assets/ff961fda-e4c9-47aa-ad23-d46ca77607e1)
+
+Successful!
+
+# Step IV: Configure VTEL Router
+
+## 1. Enable ipv6 unicast-routing as you did with Champlain and Middlebury
+
