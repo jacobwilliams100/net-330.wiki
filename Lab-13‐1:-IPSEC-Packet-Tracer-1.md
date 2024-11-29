@@ -39,3 +39,14 @@
 ... and on Middlebury router
 
 ![image](https://github.com/user-attachments/assets/608d0953-7a69-41d4-8538-0c019f2febeb)
+
+## 3. Configure the IKE Phase 2 IPSec Policy
+
+### a. Create the transform-set "VPN-SET" to use esp-aes and esp-sha-hmac as your cryptographic settings
+
+![image](https://github.com/user-attachments/assets/a857ad34-5a27-4a93-b898-212c48a6234b)
+
+![image](https://github.com/user-attachments/assets/5d823bcd-195f-4a49-8374-0106ce685796)
+
+### b. Create the crypto map "VPN-MAP" that binds all of the Phase 2 paramters together. We will use sequence number 10 and identify it as an ipsec-isakmp map.
+
