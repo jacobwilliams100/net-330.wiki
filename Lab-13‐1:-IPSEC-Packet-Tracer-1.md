@@ -9,3 +9,33 @@
 ![image](https://github.com/user-attachments/assets/58a3685f-03f6-4554-9696-1579f577b6ae)
 
 ![image](https://github.com/user-attachments/assets/5f6fe247-41be-483d-88c0-ae5308601538)
+
+![image](https://github.com/user-attachments/assets/2816ce9e-c607-485b-bcee-cc456d43543f)
+
+## 2. Assign default routes on Champlain and Middlebury Routers to point to VTEL
+
+![image](https://github.com/user-attachments/assets/0a64f0c9-52c0-43f6-a56a-cb0c81854a0b)
+
+![image](https://github.com/user-attachments/assets/6f8005ce-97e0-4dd1-815d-8594e838fa52)
+
+## 3. You should be able to ping Champlain router to Middlebury router on Public IPs
+
+![image](https://github.com/user-attachments/assets/8b6d7dd2-7438-4770-85cf-db6c57bbca4c)
+
+![image](https://github.com/user-attachments/assets/b4b89ef8-ebe6-4413-91aa-75cf2af7935e)
+
+# Configure Champlain Router
+
+## 1. Identify traffic to send through tunnel with access-list
+
+![image](https://github.com/user-attachments/assets/c6c38760-e3ee-417e-9db3-6349e7f62add)
+
+![image](https://github.com/user-attachments/assets/fe64b39f-bb4b-4d5b-9316-2aa5597d8468)
+
+## 2. Configure IKE Phase 1 ISAKMP Policy on Champlain Router
+
+![image](https://github.com/user-attachments/assets/ed18c3b5-86f6-46f7-9623-6d5b826a7522)
+
+... and on Middlebury router
+
+![image](https://github.com/user-attachments/assets/608d0953-7a69-41d4-8538-0c019f2febeb)
