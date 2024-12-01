@@ -28,7 +28,7 @@
 
 ## 1. Identify traffic to send through tunnel with access-list
 
-![image](https://github.com/user-attachments/assets/c6c38760-e3ee-417e-9db3-6349e7f62add)
+![image](https://github.com/user-attachments/assets/ab498f8f-8ec8-4d04-8340-7ea6f09d1e01)
 
 ![image](https://github.com/user-attachments/assets/fe64b39f-bb4b-4d5b-9316-2aa5597d8468)
 
@@ -71,3 +71,5 @@ show crypto ipsec sa on each router:
 ![image](https://github.com/user-attachments/assets/0bb7a5ca-e224-431b-b3dd-2efd0ecf6622)
 
 ![image](https://github.com/user-attachments/assets/c86f2a70-11c4-415e-a0bc-fa9a75f69093)
+
+Ping between Champlain and Middlebury servers in both directions
