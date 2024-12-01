@@ -48,5 +48,5 @@
 
 ![image](https://github.com/user-attachments/assets/5d823bcd-195f-4a49-8374-0106ce685796)
 
-### b. Create the crypto map "VPN-MAP" that binds all of the Phase 2 paramters together. We will use sequence number 10 and identify it as an ipsec-isakmp map.
+### b. Create the crypto map "VPN-MAP" that binds all of the Phase 2 parameters together. We will use sequence number 10 and identify it as an ipsec-isakmp map.
 
