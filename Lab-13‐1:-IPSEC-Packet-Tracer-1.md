@@ -50,3 +50,24 @@
 
 ### b. Create the crypto map "VPN-MAP" that binds all of the Phase 2 parameters together. We will use sequence number 10 and identify it as an ipsec-isakmp map.
 
+![image](https://github.com/user-attachments/assets/443ea7fd-2966-43b6-994c-467704d45e31)
+
+![image](https://github.com/user-attachments/assets/570ad3c2-d97e-490c-bced-db6bd207eac4)
+
+## 4. Configure the "crypto map" on the outgoing interface
+
+![image](https://github.com/user-attachments/assets/aa298a92-c4f1-4c14-9e92-d566e31bbd5c)
+
+![image](https://github.com/user-attachments/assets/6754bc28-b448-4ea8-96f8-894f1c49faf2)
+
+### Configure Middlebury Router
+
+I have been doing this as I go.
+
+### Verification
+
+show crypto ipsec sa on each router:
+
+![image](https://github.com/user-attachments/assets/0bb7a5ca-e224-431b-b3dd-2efd0ecf6622)
+
+![image](https://github.com/user-attachments/assets/c86f2a70-11c4-415e-a0bc-fa9a75f69093)
