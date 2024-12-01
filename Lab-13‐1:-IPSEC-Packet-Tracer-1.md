@@ -50,9 +50,9 @@
 
 ### b. Create the crypto map "VPN-MAP" that binds all of the Phase 2 parameters together. We will use sequence number 10 and identify it as an ipsec-isakmp map.
 
-![image](https://github.com/user-attachments/assets/443ea7fd-2966-43b6-994c-467704d45e31)
+![image](https://github.com/user-attachments/assets/b6425471-023e-4188-8502-c0b383830e8d)
 
-![image](https://github.com/user-attachments/assets/570ad3c2-d97e-490c-bced-db6bd207eac4)
+![image](https://github.com/user-attachments/assets/b70adba7-0531-43ca-8b20-8e2ccbc1ee30)
 
 ## 4. Configure the "crypto map" on the outgoing interface
 
@@ -66,10 +66,22 @@ I have been doing this as I go.
 
 ### Verification
 
-show crypto ipsec sa on each router:
+```show crypto ipsec sa``` on each router:
 
-![image](https://github.com/user-attachments/assets/0bb7a5ca-e224-431b-b3dd-2efd0ecf6622)
+![image](https://github.com/user-attachments/assets/ecd00426-35dd-4241-8c47-17afeb7c4554)
 
-![image](https://github.com/user-attachments/assets/c86f2a70-11c4-415e-a0bc-fa9a75f69093)
+![image](https://github.com/user-attachments/assets/d9ac6cc1-77e2-4e22-8458-573409615632)
 
 Ping between Champlain and Middlebury servers in both directions
+
+![image](https://github.com/user-attachments/assets/2f772b3c-5960-4676-91e3-1055b14afa71)
+
+![image](https://github.com/user-attachments/assets/5e0b50cd-4cb2-4df2-9840-7a6e02cb9658)
+
+The VPN Tunnel is working properly!
+
+Now do ```show crypto ipsec sa``` on each router again, it should show some encrypted packets
+
+![image](https://github.com/user-attachments/assets/2798003e-934d-4d0d-b9f4-c3bac1ecb07a)
+
+![image](https://github.com/user-attachments/assets/43cecbae-a3ee-4fd3-8ae9-bf585facfa33)
