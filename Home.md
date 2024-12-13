@@ -20,6 +20,8 @@ Welcome to the net-330 wiki!
 
 [Lab 9‐1: Build‐a‐Network Challenge 1](https://github.com/jacobwilliams100/net-330/wiki/Lab-9%E2%80%901:-Build%E2%80%90a%E2%80%90Network-Challenge-1)
 
+[Lab 9‐2: Build‐a‐Network Challenge 2](https://github.com/jacobwilliams100/net-330/wiki/Lab-9%E2%80%902:-Build%E2%80%90a%E2%80%90Network-Challenge-2)
+
 [Lab 11‐1: Cisco Access‐List Assignment](https://github.com/jacobwilliams100/net-330/wiki/Lab-11%E2%80%901:-Cisco-Access%E2%80%90List-Assignment)
 
 [Lab 12‐1 IPv6 PT Lab](https://github.com/jacobwilliams100/net-330/wiki/Lab-12%E2%80%901-IPv6-PT-Lab)
